@@ -1,0 +1,1 @@
+First release: the full NRI Swadesh Desk web app as an Android app. Sign in, start requests, and follow quotes and proof. Web content updates automatically — no app update needed for content changes.

@@ -1,0 +1,9 @@
+NRI Swadesh Desk helps Non-Resident Indians get things done in India without being there.
+
+Post a task — certificates, land records, elder care, property upkeep and more, in Kochi and major cities across Kerala and South India — get a fixed quote, and a verified local partner does the work. You follow every step and receive photo and document proof.
+
+This app is the full swadeshdesk.com web app in an Android app icon (a Trusted Web Activity): sign in, start and track requests, and chat with the desk. Content updates instantly on the server; the app itself rarely needs updating.
+
+Sign-in: Google, Facebook, Apple, or email. Privacy policy: https://swadeshdesk.com/privacy
+
+This wrapper is free and open source (MIT); the web service it opens is operated by NRI Swadesh Desk. Support: support@swadeshdesk.com
