@@ -10,7 +10,7 @@ metadata in `fastlane/metadata/android/en-US/`.
 | GitHub Releases | $0 | ✅ Live — v1.0.0 APK + AAB + SHA-256 |
 | Obtainium (direct deep link) | $0 | ✅ Works today: `obtainium://add/https://github.com/remisharoon/nri-swadesh-desk-android` (linked from site footer) |
 | Obtainium searchable apps list | $0 | ⏳ Not eligible yet — their criteria require ≥35 stars and repo ≥4 months old. Re-request after ~2026-04-12 if starred |
-| IzzyOnDroid | $0 | 📝 Ready to file (below) — needs a Codeberg account |
+| IzzyOnDroid | $0 | 📝 Ready to file (below) — attempted 2026-12-12: email to team@izzyondroid.org failed (Outlook mailbox SMTP AUTH disabled, 535) and Codeberg signup is anti-bot gated (Anubis, needs a human browser). Create a Codeberg account, then file with the text below |
 | F-Droid (main) | $0 | 📝 RFP ready (below) — needs a GitLab account; note their rules also want 3+ months of public development and native enhancements beyond a website wrapper, so expect an uphill review |
 | Samsung Galaxy Store | $0 fee | 🔒 Blocked on owner — needs commercial seller status + D-U-N-S identity verification in Seller Portal (seller.samsungapps.com). Upload the AAB from the release once approved |
 | Huawei AppGallery | $0 fee | 🔒 Blocked on owner — needs Huawei ID + identity verification (ID + bank card) in AppGallery Connect. Note: TWA needs Chrome, which Huawei phones without Google services may lack |
@@ -20,8 +20,19 @@ metadata in `fastlane/metadata/android/en-US/`.
 
 ## IzzyOnDroid — ready-to-paste inclusion request
 
-File at https://codeberg.org/IzzyOnDroid/repodata/issues/new (Codeberg account
-required), using their New App Request template:
+Attempted 2026-12-12 from the agent environment — could not complete:
+email to team@izzyondroid.org failed with Outlook `535 SmtpClientAuthentication
+is disabled for the Mailbox` (that mailbox's SMTP AUTH is off — note this may
+also affect OTP email sends; check/re-enable SMTP AUTH or move sending to a
+provider behind the mailer interface), and Codeberg account signup sits
+behind an Anubis anti-bot challenge (`/user/sign_up` → “Making sure you're
+not a bot!”) that needs a human browser.
+
+To finish (2 minutes): open https://codeberg.org/user/sign_up in a browser,
+register (suggested username `swadeshdesk`, email `support@swadeshdesk.com`),
+verify the email, then file at
+https://codeberg.org/IzzyOnDroid/repodata/issues/new using their New App
+Request template with:
 
 - **Name:** NRI Swadesh Desk
 - **Package:** `com.swadeshdesk.app`
