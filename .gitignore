@@ -1,0 +1,14 @@
+# Signing key lives outside this repo (see README) — never commit it.
+*.keystore
+signing.properties
+node_modules/
+app-*.apk
+*.idsig
+*.aab
+.gradle/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+.DS_Store
